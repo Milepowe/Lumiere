@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lumière.App/Lumière.App.csproj" />
+    <Project Path="src/Lumière.Core/Lumière.Core.csproj" />
+  </Folder>
+</Solution>
