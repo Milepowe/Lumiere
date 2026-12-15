@@ -1,4 +1,4 @@
-namespace Lumière.Core;
+namespace Lumière.Core.Apps;
 
 public class DesktopEntryParser
 {
