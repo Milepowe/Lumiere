@@ -1,6 +1,3 @@
-﻿namespace Lumière.Core;
+namespace Lumière.Core;
 
-public class Class1
-{
-
-}
+public class Class1 { }

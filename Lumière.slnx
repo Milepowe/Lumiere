@@ -3,4 +3,7 @@
     <Project Path="src/Lumière.App/Lumière.App.csproj" />
     <Project Path="src/Lumière.Core/Lumière.Core.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lumière.Core.Tests/Lumière.Core.Tests.csproj" />
+  </Folder>
 </Solution>
