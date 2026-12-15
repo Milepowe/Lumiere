@@ -1,3 +1,3 @@
 namespace Lumière.Core.Apps;
 
-public record AppEntry(string Name, string Exec, string Comment, int Score);
+public record AppEntry(string? Icon, string Name, string Exec, string? Comment);
