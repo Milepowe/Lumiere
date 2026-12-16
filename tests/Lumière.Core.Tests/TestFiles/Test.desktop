@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=TestDesktop
+Comment=A cool test
+Icon=AnIcon
+Exec=testexec

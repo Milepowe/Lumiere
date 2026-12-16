@@ -22,4 +22,10 @@
     <ProjectReference Include="..\..\src\Lumière.Core\Lumière.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="TestFiles\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
