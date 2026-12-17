@@ -11,8 +11,8 @@ public class DesktopEntryParser
     {
         string name = "";
         string exec = "";
-        string icon = "";
-        string comment = "";
+        string? icon = null;
+        string? comment = null;
         bool inDesktopEntry = false;
 
         foreach (string line in desktopFile)
@@ -56,7 +56,13 @@ public class DesktopEntryParser
                 }
             }
         }
-
-        return new(icon, name, exec, comment);
+        if (name == "" || exec == "")
+        {
+            return null;
+        }
+        else
+        {
+            return new(icon, name, exec, comment);
+        }
     }
 }
