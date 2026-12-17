@@ -31,28 +31,28 @@ public class DesktopEntryParser
                     continue;
                 }
 
-                if (line.StartsWith("Name="))
-                {
-                    name = line["Name=".Length..];
-                    continue;
-                }
+                string[] key = line.Trim().Split("=");
 
-                if (line.StartsWith("Exec="))
+                switch (key[0])
                 {
-                    exec = line["Exec=".Length..];
-                    continue;
-                }
+                    case "Name":
+                        name = key[1];
+                        break;
 
-                if (line.StartsWith("Icon="))
-                {
-                    icon = line["Icon=".Length..];
-                    continue;
-                }
+                    case "Exec":
+                        exec = key[1];
+                        break;
 
-                if (line.StartsWith("Comment="))
-                {
-                    comment = line["Comment=".Length..];
-                    continue;
+                    case "Icon":
+                        icon = key[1];
+                        break;
+
+                    case "Comment":
+                        comment = key[1];
+                        break;
+
+                    default:
+                        continue;
                 }
             }
         }

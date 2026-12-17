@@ -3,3 +3,9 @@ Name=TestDesktop
 Comment=A cool test
 Icon=AnIcon
 Exec=testexec
+
+[Not Desktop Entry]
+Name=Fake
+Comment=FakeComment
+Icon=FakeIcon
+Exec=NotAnExec
