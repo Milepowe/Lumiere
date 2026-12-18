@@ -1,6 +1,6 @@
 # Lumière
 
-> **Status:** Early development (pre-alpha). Core features are currently being built.
+> **Status:** I'm archiving this project for now, I may finish it when I will feel like it.
 
 A simple, keyboard-first application launcher and file picker for Linux built with **C# / .NET 11** and **GTK4**, inspired by Apple Spotlight.
 
@@ -28,6 +28,6 @@ dotnet test
 
 ## Project Structure
 
-- `src/Lumière.App`           — Desktop application entry point and UI
-- `src/Lumière.Core`          — Core launcher, indexing, calculator and shared logic
-- `tests/Lumière.Core.Tests`  — xUnit test suite
+- `src/Lumière.App` — Desktop application entry point and UI
+- `src/Lumière.Core` — Core launcher, indexing, calculator and shared logic
+- `tests/Lumière.Core.Tests` — xUnit test suite
